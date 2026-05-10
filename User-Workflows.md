@@ -30,7 +30,7 @@ Admins manage the system, including registering machines and managing user accou
 4. Admin can change their own password
 5. Admin logs out
 
-## (Microcontroller)
+## Microcontroller
 
 Microcontrollers with sensors that report when the machines turn ON or OFF.
 
