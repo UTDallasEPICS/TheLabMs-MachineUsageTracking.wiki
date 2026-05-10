@@ -8,7 +8,7 @@ A full-stack framework that handles both the website interface and the backend s
 
 **What it does:**
 - Displays the web pages users see in their browser
-- Handles the backend API that IoT devices communicate with
+- Handles the backend API that microcontrollers communicate with
 - Manages routing between different pages
 - Manages the server that receives data from sensors
 
