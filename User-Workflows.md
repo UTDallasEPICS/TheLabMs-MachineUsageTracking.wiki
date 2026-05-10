@@ -4,7 +4,7 @@ There are three types of users in this system:
 
 ## Regular User
 
-Regular users are lab technicians or equipment operators who want to see machine usage data.
+Regular users are anyone who wants to see machine usage data.
 
 **Typical workflow:**
 1. User creates an account by entering email and password on the registration page
@@ -21,7 +21,7 @@ Admins manage the system, including registering machines and managing user accou
 
 **Typical workflow:**
 1. Admin logs in through the admin login page (separate from regular user login) using their admin credentials
-2. Admin accesses the admin dashboard where they can:
+2. Admin accesses the admin dashboard, where they can:
    - View pending user registrations and approve or deny them
    - View all registered users and delete accounts if needed
    - Register new machines (microcontrollers) and get API keys for them
